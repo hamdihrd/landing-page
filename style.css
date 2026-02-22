@@ -1,0 +1,145 @@
+body {
+  font-family: Roboto;
+  display: flex;
+  flex-direction: column;
+}
+.header,
+.footer {
+  background-color: #1f2937;
+  color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  padding: 1px 20px;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 50px;
+}
+.logo {
+  padding: 20px;
+  font-size: x-large;
+  font-weight: 700;
+}
+.links {
+  display: flex;
+  gap: 20px;
+  cursor: pointer;
+  list-style-type: none;
+}
+.info {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+}
+.main-text {
+  font-weight: 900;
+  color: #f9faf8;
+  font-size: x-large;
+}
+.img-place {
+  min-width: 400px;
+  height: 200px;
+  background-color: #5b6574;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.text {
+  max-width: 500px;
+}
+.info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.btn-sign {
+  cursor: pointer;
+  background-color: #3882f6;
+  width: 80px;
+  text-align: center;
+  padding: 5px;
+  border-radius: 4px;
+  font-size: large;
+  margin-bottom: 10px;
+}
+
+.main-h {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main-h .title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  padding: 15px;
+  color: #1f2937;
+}
+.item-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.item {
+  max-width: 200px;
+  flex-direction: column;
+}
+.img {
+  width: 200px;
+  height: 200px;
+  border: #3882f6 solid 2px;
+  border-radius: 15px;
+}
+.main .info {
+  text-align: center;
+  padding: 15px;
+}
+.main-m {
+  background-color: #e5e7eb;
+  padding: 100px 150px;
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  color: #1f2937;
+}
+.attribution {
+  margin-top: 30px;
+  text-align: right;
+  font-weight: 600;
+}
+.main-f {
+  margin: 100px 150px;
+  padding: 80px 120px;
+  background-color: #3882f6;
+  border-radius: 5px;
+  color: #f9faf8;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.callout-text {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.signup-button {
+  background-color: #3882f6;
+  cursor: pointer;
+  border: #f9faf8 solid 2px;
+  min-width: 80px;
+  height: 25px;
+  text-align: center;
+  padding: 5px;
+  border-radius: 4px;
+  font-size: large;
+  margin-bottom: 10px;
+}
+.footer {
+  height: 50px;
+  padding-top: 40px;
+  text-align: center;
+}
